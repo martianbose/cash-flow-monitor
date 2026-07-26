@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: cash-flow-monitor
+    runtime: python
+    plan: free
+    buildCommand: pip install .
+    startCommand: cash-flow serve --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.4
+      - key: CASH_FLOW_DB
+        value: /tmp/cash_flow.db

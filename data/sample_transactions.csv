@@ -1,0 +1,5 @@
+transaction_id,date,type,category,department,vendor,description,amount
+TX-3001,2026-07-26,income,Sales,Revenue,Northstar Logistics,Platform subscription,42000
+TX-3002,2026-07-24,income,Consulting,Revenue,Aperture Health,Implementation services,18500
+TX-3003,2026-07-25,expense,Payroll,People,Payroll,Monthly payroll,11200
+TX-3004,2026-07-23,expense,Software,Technology,Cloud Systems,Cloud infrastructure,9800
